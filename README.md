@@ -70,30 +70,10 @@ plotly
 
 ### Execution Pipeline
 
-1. **Data Acquisition**
-   ```bash
-   # Execute web scraping modules
-   python -m crawl.eco_crawl
-   python -m crawl.media_crawl
-   python -m crawl.meta_crawl
-   ```
+1. Data Acquisition
+2. Data Preprocessing
+3. Model Training and Evaluation
 
-2. **Data Preprocessing**
-   ```bash
-   # Run preprocessing pipeline
-   python -m clean_featureEngineering.data_merge_clean
-   python -m clean_featureEngineering.feature_engineering
-   ```
-
-3. **Model Training and Evaluation**
-   ```bash
-   # Regression models
-   python -m model.model_regression
-   
-   # Clustering analysis
-   python -m model.dbscan_cluster
-   python -m model.hierarchical_clustering
-   ```
 
 ## Results and Performance
 
